@@ -4,11 +4,18 @@
 
 ## 当前发布
 
-- **[EveDealer 3.6.0-preview.67](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.6.0-preview.67)** — Windows x64 自包含预览版
-  - [下载软件包](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.6.0-preview.67/EveDealer-3.6.0-preview.67-win-x64.zip)
-  - [校验文件](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.6.0-preview.67/EveDealer-3.6.0-preview.67-SHA256SUMS.txt)
-  - SHA-256：`03F21A2C9BC1C6CED7CA3533B35829AD3EA6C6EFCC99BB30EF1D3BCCD85E84F9`
-  - 预览版未作正式代码签名，只支持手动下载更新。
+**[EVE Dealer 3.6.0-preview.70](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.6.0-preview.70)** · Windows x64 自包含预览版
+
+- [下载运行包](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.6.0-preview.70/EveDealer-3.6.0-preview.70-win-x64.zip) · [SHA-256 校验文件](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.6.0-preview.70/EveDealer-3.6.0-preview.70-SHA256SUMS.txt)
+- 运行包的 SHA-256 为 `6C41D1D7EEC42A7B5E1D459C77ECABBA8558C9EB9FCC1C347D42EA8376CCA7A1`。
+- 只要一个有效登录角色同时满足军团和联盟条件，其他角色也能使用战况情报。私人数据的授权仍按角色区分。
+- 已包含 [preview.69](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.6.0-preview.69) 的物资估价、联盟图标补取和 3D 动态 XZ 网格。
+
+## 更新方式
+
+旧版用户请先手动升级到 preview.70。核对哈希并解压到可写目录，备份数据，退出旧版后只替换 EveDealer.Desktop.exe，保留 data 目录和配置。
+
+从 preview.70 起，启动时检查本仓库的 Releases。发现新版本后，主窗口在前台且空闲时弹窗询问。确认后会下载并验证附件长度、SHA-256、程序标识和版本，再替换并重启。可在设置中回滚上一版程序，数据库不会随之回滚。程序不再要求正式代码签名，更新依赖本仓库的发布权限和 HTTPS。
 
 ## 下载
 
