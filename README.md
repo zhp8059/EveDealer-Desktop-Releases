@@ -4,46 +4,40 @@
 
 ## 当前发布
 
-**[EVE Dealer 3.7.5 正式版](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.7.5)** · 2026-12-28 · Windows x64
+**[EVE Dealer 3.7.6 正式版](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.7.6)** · 2026-12-28 · Windows x64
 
-[下载 Windows x64 运行包（227.3 MiB）](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.7.5/EveDealer-3.7.5-win-x64.zip) · [下载 SHA-256 校验文件](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.7.5/EveDealer-3.7.5-SHA256SUMS.txt)
+[下载 Windows x64 运行包（227.3 MiB）](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.7.6/EveDealer-3.7.6-win-x64.zip) · [下载 SHA-256 校验文件](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.7.6/EveDealer-3.7.6-SHA256SUMS.txt)
 
-运行包 SHA-256 为 `A76470C57FC5B7BC309E66421BE5FF9F3A6E3FC2DDE588CCC5297F813C96C03A`。
+运行包 SHA-256 为 `FD33DB04AD25D5D7948AF22F7BF347ABEF4C5C4707846278C2F96572980F1D49`。
 
-[上一个正式版 3.7.4](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.7.4) · [所有版本](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases)
+[上一个正式版 3.7.5](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.7.5) · [所有版本](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases)
 
-## 3.7.5 更新内容
+## 3.7.6 更新内容
 
-- **跨星域交易**　即时成交和挂单估算都在一张表中显示全部命中商品，滚动即可查看，点击表头可对全部结果排序。更新所选商品的成交历史后，仍符合条件的商品会保持选中。同步整条路线期间暂停扫描，两站同步完成后自动扫描。
-- **即时成交**　先显示本地撮合结果，再分批补齐候选商品缺失或过期的成交历史，显示进度与剩余数量。已核实近 30 天无成交时，日均量显示 0，占用天数显示“—”。未取得数据时保留缺失或过期提示。
-- **历史图表**　均价和成交量增加日期轴、数值刻度和单位。记录点按实际日期间隔排列，悬停可查看日期和数值。7、30、90 天均按完整 UTC 日计算。
-- **扫描性能**　只汇总路线两端有对应报价的商品历史。切换模块或最小化后，历史继续保存，减少中间批次的重复计算。重新扫描复用有效缓存。
-- **资产与挂单**　修复多页资产读取中途返回空页时覆盖旧库存的问题。个人挂单按各页最晚的缓存到期时间提示。成交历史遇到重复日期或无效数据时保留原记录。
+- **库存和资产定位**　输入中文名、英文名或类型 ID，可在当前角色或军团范围内查找物品，候选覆盖所有页。单击候选、按 Tab，或用方向键选中后按回车，即可按物品类型精确筛选。直接回车仍可按输入内容查找，资产定位保留星系联想。
+- **位置显示**　隐藏路径里系统附加的编号和「自动装配」，保留站名中的数字、机库和货舱。复制位置时使用简洁路径。悬停在库存明细或资产定位的位置列可核对编号，同名容器仍分开统计。
+- **萨沙入侵**　「已结束」列表和详情按观测时保存的联盟编号补查名称。已有名称会保留，缺名时先读缓存，再查询公开资料。暂时查不到的仍显示编号。补查到的名称可能与观测当时不同。
+- **跨星域交易**　切回游戏后继续分批下载并保存成交历史，减少后台整表重算。回到前台后随下一批更新，任务结束时显示最终结果。市场分析和路线估价只清点相关站点的订单，继续检查数据完整性。
+- **精炼和行星加工**　调整配矿的矿种筛选和配方检查顺序。行星加工搜索保留仍匹配的选中项，修改核算参数后继续提示重新计算。两页减少首次打开时的重复排版。
 
-### 怎样看即时成交结果
+### 验证范围
 
-同步行显示订单笔数，命中行显示满足条件的商品种数。吉他到静寂谷的即时成交按吉他 IV-4 的卖单和 4-HWWF 的 WinterCo. Central Station 买单逐档撮合，计入税费、运费和滑点。打算运到目的地自行挂售时，可切换到“挂单估算”，实际成交时间和售价取决于市场。
-
-表中日均量为目的星域最近 30 个完整 UTC 日的成交总量除以 30。占用天数为撮合数量除以日均量。单站订单与星域成交量的统计范围不同。
-
-### 验证结果
-
-- 640 项自动化测试通过。单表滚动和排序覆盖 26、105、5,749 条模拟结果。
-- Windows x64 运行包通过三轮基础自检、静态数据扩展自检和三轮各 33 个普通页面的检查。已在隔离目录验证从 3.7.4 升级、启动失败恢复和回退。
-- 军团权限和 5、10、20 个角色的并发负载使用模拟数据验证。真实军团数据、游戏多开和连续 24 小时运行尚未实测。
+- 646 项自动化测试通过。库存和资产定位在模拟个人、军团资产中验证了物品联想、切换归属和同名容器分开统计。
+- Windows x64 程序通过基础自检、静态数据扩展自检和 33 个普通页面入口检查。使用 3.7.5 的更新代码在隔离目录验证了包校验、程序替换、新版自检和启动失败恢复。
+- 未使用真实角色或军团资产测试。普通入口检查跳过 6 个受限页面，萨沙入侵的历史名称解析使用模拟用例验证。
 
 ## 安装与更新
 
-- 3.7.4 用户可在设置中检查更新。已使用 3.7.5 本地候选版的用户不会收到同版本更新提示。文件版本 3.7.5.2 与本次正式版程序一致。
-- 首次安装请核对 ZIP 的 SHA-256，解压到可写目录后运行 `EveDealer.Desktop.exe`，无需另装 .NET SDK。
-- 手动升级前请退出旧程序，备份原程序、配置和 `data` 目录。将新包解压到临时目录，只替换原目录中的 `EveDealer.Desktop.exe`，保留配置和数据。回退程序不会回退数据库。
+- 使用 3.7.5 或 3.7.6 R1 至 R3 时，可在设置中检查更新。已安装 3.7.6 正式版时不会重复提示。
+- 首次安装请核对 ZIP 的 SHA-256，解压到可写目录后运行 EveDealer.Desktop.exe。无需另装 .NET SDK。
+- 手动更新前请退出旧程序，备份原程序、配置和 data 目录。将下载包解压到临时目录，只替换原目录中的 EveDealer.Desktop.exe，保留配置和数据。回退程序不会回退数据库。
 
 ## 使用提醒
 
 - 仅从本仓库的 [Releases](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases) 下载运行包。可用 PowerShell 核对压缩包摘要。
 
   ```powershell
-  Get-FileHash -Algorithm SHA256 .\EveDealer-3.7.5-win-x64.zip
+  Get-FileHash -Algorithm SHA256 .\EveDealer-3.7.6-win-x64.zip
   ```
 
 - 程序更新会检查附件长度、SHA-256、程序标识和版本。更新依赖发布仓库权限与 HTTPS，不要求正式代码签名。
