@@ -2,6 +2,12 @@
 
 本仓库用于发布 EVE Dealer Windows 运行包、校验文件与更新说明。
 
+## 预发布 · 3.8.0 R29 TQ9
+
+[版本说明](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.8.0-R29) · [Windows x64 单文件 EXE](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.8.0-R29/EveDealer-3.8.0-R29-win-x64.exe) · [ZIP](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.8.0-R29/EveDealer-3.8.0-R29-win-x64.zip) · [SHA-256](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/download/v3.8.0-R29/EveDealer-3.8.0-R29-SHA256SUMS.txt) · [源码](https://github.com/zhp8059/EveDealer-Desktop/tree/v3.8.0-R29)
+
+本次预发布提供七个测试功能、共享市场目录、生产规划和星图跳桥改进。建议先备份并另存到新目录试用。正式版自动更新通道不变。已知限制见版本说明。
+
 ## 当前发布
 
 **[EVE Dealer 3.7.6 正式版](https://github.com/zhp8059/EveDealer-Desktop-Releases/releases/tag/v3.7.6)** · 2026-12-28 · Windows x64
